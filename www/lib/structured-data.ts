@@ -146,3 +146,31 @@ export function buildServicesItemList(
     })),
   }
 }
+
+export function buildProjectsItemList(
+  projects: readonly { name: string; description: string; href?: string }[]
+): Record<string, unknown> | null {
+  const base = getBaseUrl()
+  if (!base) {
+    return null
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: `${site.name} projects`,
+    description: "Products and apps built by the company.",
+    url: `${base}/projects`,
+    numberOfItems: projects.length,
+    itemListElement: projects.map((project, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "SoftwareApplication",
+        name: project.name,
+        description: project.description,
+        ...(project.href ? { url: project.href } : {}),
+      },
+    })),
+  }
+}

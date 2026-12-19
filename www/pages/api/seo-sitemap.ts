@@ -2,7 +2,7 @@ import type { NextApiRequest, NextApiResponse } from "next"
 
 import { getBaseUrl } from "lib/site-url"
 
-const paths = ["", "/services", "/about", "/contact", "/legal"] as const
+const paths = ["", "/services", "/projects", "/about", "/contact", "/legal"] as const
 
 function escapeXml(value: string): string {
   return value

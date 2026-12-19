@@ -21,6 +21,11 @@ export const site: SiteConfig = {
       activePathNames: ["/services"],
     },
     {
+      title: "Projects",
+      href: "/projects",
+      activePathNames: ["/projects"],
+    },
+    {
       title: "About",
       href: "/about",
       activePathNames: ["/about"],
