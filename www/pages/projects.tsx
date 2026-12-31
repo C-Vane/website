@@ -91,7 +91,7 @@ export default function ProjectsPage() {
   return (
     <Layout
       title="Projects"
-      description="Products and apps we have built and run ourselves, including Pack AI and Kandido."
+      description="Products and apps we have built and run ourselves, including Pack AI and Spontevia Jobs."
     >
       {projectsStructuredData ? <JsonLd data={projectsStructuredData} /> : null}
 

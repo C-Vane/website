@@ -26,10 +26,10 @@ export const projects: Project[] = [
     tags: ["AI", "HR-tech", "B2B SaaS"],
   },
   {
-    name: "Kandido",
-    tagline: "Your job search on autopilot",
+    name: "Spontevia Jobs",
+    tagline: "Find jobs, tailor your CV and apply",
     description:
-      "An AI job search assistant for Europe. Kandido finds real jobs, tailors your CV and cover letter for each one, applies for you and forwards the interviews.",
+      "A job search service for Europe. Spontevia Jobs finds real jobs, gets your CV and cover letter ready for each one, applies once you say yes and tracks every reply.",
     href: "https://jobs.cattabiani.eu",
     status: "live",
     tags: ["AI", "Job search", "Consumer"],
